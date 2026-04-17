@@ -1,0 +1,51 @@
+client_id,client_name,exemption_type,submission_date,deadline,vetting_team,status,priority,resolution_date,days_open,overdue
+CLT001,Apex Capital Ltd,KYC Documentation Waiver,2025-03-13,2025-04-12,Risk & Controls,Pending,High,,19,0
+CLT002,Meridian Asset Management,Periodic Review Exemption,2024-10-27,2024-11-26,Legal Review,Pending,High,,156,1
+CLT003,Crestwood Partners,Periodic Review Exemption,2024-11-25,2025-01-09,Compliance Desk A,Approved,Low,2025-01-03,39,0
+CLT004,Vantage Equity Group,Onboarding Deadline Extension,2025-01-16,2025-03-02,Risk & Controls,Rejected,High,2025-01-31,15,0
+CLT005,Orion Financial Services,AML Enhanced Due Diligence Waiver,2025-01-17,2025-03-18,Compliance Desk B,Pending,Medium,,74,1
+CLT006,Thornbridge Investments,Onboarding Deadline Extension,2024-10-27,2024-11-26,Compliance Desk A,Under Review,Medium,,156,1
+CLT007,Atlas Wealth Management,KYC Documentation Waiver,2025-03-04,2025-05-03,Legal Review,Under Review,Medium,,28,0
+CLT008,Pinnacle Fund Services,Periodic Review Exemption,2024-10-21,2024-12-20,Risk & Controls,Approved,Low,2024-10-30,9,0
+CLT009,Sterling Bridge Capital,AML Enhanced Due Diligence Waiver,2024-10-12,2024-11-26,Compliance Desk A,Rejected,High,2024-11-10,29,0
+CLT010,Nexus Securities,AML Enhanced Due Diligence Waiver,2024-12-11,2025-03-11,Compliance Desk B,Under Review,High,,111,1
+CLT011,Harbour Point Advisors,Periodic Review Exemption,2024-12-08,2025-01-07,Compliance Desk B,Under Review,High,,114,1
+CLT012,Solaris Investment Group,Onboarding Deadline Extension,2024-11-11,2025-02-09,Risk & Controls,Escalated,Low,,141,1
+CLT013,Redwood Asset Partners,AML Enhanced Due Diligence Waiver,2025-02-20,2025-04-06,Compliance Desk A,Pending,High,,40,0
+CLT014,Monarch Capital Solutions,AML Enhanced Due Diligence Waiver,2024-12-20,2025-03-20,Compliance Desk A,Pending,Low,,102,1
+CLT015,Zenith Portfolio Management,Onboarding Deadline Extension,2024-12-20,2025-02-03,Legal Review,Rejected,Low,2025-01-23,34,0
+CLT016,Bridgewater Advisory,CKO Certification Exemption,2024-11-06,2025-01-05,Compliance Desk B,Approved,Low,2024-11-27,21,0
+CLT017,Castleton Fund Group,Periodic Review Exemption,2025-02-27,2025-05-28,Legal Review,Under Review,High,,33,0
+CLT018,Riverstone Asset Management,KYC Documentation Waiver,2025-02-08,2025-05-09,Compliance Desk A,Rejected,High,2025-02-23,15,0
+CLT019,Cedarwood Capital,Onboarding Deadline Extension,2025-01-17,2025-02-16,Legal Review,Approved,Medium,2025-02-24,38,0
+CLT020,Summit Financial Partners,KYC Documentation Waiver,2024-12-04,2025-01-03,Risk & Controls,Approved,Medium,2024-12-16,12,0
+CLT021,Lighthouse Investment Co,CKO Certification Exemption,2024-12-15,2025-03-15,Legal Review,Pending,Low,,107,1
+CLT022,Hawkfield Securities,Periodic Review Exemption,2024-12-07,2025-01-21,Compliance Desk A,Rejected,Medium,2025-01-13,37,0
+CLT023,Greystone Advisory Group,CKO Certification Exemption,2025-03-05,2025-04-19,Risk & Controls,Approved,Low,2025-04-12,38,0
+CLT024,Clifton Wealth Partners,Onboarding Deadline Extension,2024-10-01,2024-11-30,Compliance Desk A,Pending,Medium,,182,1
+CLT025,Ashford Capital Management,KYC Documentation Waiver,2024-12-18,2025-02-01,Compliance Desk B,Rejected,High,2024-12-28,10,0
+CLT026,Pemberton Fund Solutions,Periodic Review Exemption,2025-02-02,2025-03-04,Compliance Desk B,Pending,Medium,,58,1
+CLT027,Kingsway Investments,AML Enhanced Due Diligence Waiver,2025-02-18,2025-04-04,Legal Review,Escalated,Low,,42,0
+CLT028,Westgate Asset Partners,Onboarding Deadline Extension,2024-11-21,2025-01-20,Risk & Controls,Under Review,Low,,131,1
+CLT029,Northbrook Capital,CKO Certification Exemption,2025-01-24,2025-02-23,Compliance Desk B,Pending,High,,67,1
+CLT030,Eastfield Investment Group,Periodic Review Exemption,2025-02-28,2025-04-14,Compliance Desk B,Pending,Low,,32,0
+CLT031,Southgate Securities,CKO Certification Exemption,2025-03-11,2025-04-10,Compliance Desk A,Escalated,Medium,,21,0
+CLT032,Lakewood Fund Management,AML Enhanced Due Diligence Waiver,2024-10-19,2024-12-03,Legal Review,Pending,High,,164,1
+CLT033,Hillcrest Advisory,CKO Certification Exemption,2025-02-24,2025-05-25,Legal Review,Rejected,High,2025-03-07,11,0
+CLT034,Oakwood Capital Partners,AML Enhanced Due Diligence Waiver,2024-10-25,2025-01-23,Legal Review,Under Review,Low,,158,1
+CLT035,Fernwood Investment Services,KYC Documentation Waiver,2024-10-14,2024-11-13,Legal Review,Approved,High,2024-11-03,20,0
+CLT036,Brookfield Asset Group,Periodic Review Exemption,2024-11-19,2025-01-03,Legal Review,Pending,High,,133,1
+CLT037,Chadwick Financial,CKO Certification Exemption,2024-12-11,2025-03-11,Compliance Desk A,Under Review,Low,,111,1
+CLT038,Dunmore Capital,Periodic Review Exemption,2024-10-26,2024-11-25,Compliance Desk A,Escalated,High,,157,1
+CLT039,Fairfield Securities,Onboarding Deadline Extension,2024-11-12,2025-02-10,Legal Review,Pending,Medium,,140,1
+CLT040,Greenfield Advisory,Onboarding Deadline Extension,2024-10-16,2024-11-30,Compliance Desk A,Escalated,Medium,,167,1
+CLT041,Hartwell Investments,Onboarding Deadline Extension,2025-01-25,2025-03-26,Legal Review,Pending,Medium,,66,1
+CLT042,Ironside Capital,Periodic Review Exemption,2024-11-25,2024-12-25,Compliance Desk A,Approved,High,2024-12-03,8,0
+CLT043,Juniper Asset Management,Periodic Review Exemption,2025-02-27,2025-05-28,Compliance Desk B,Pending,Low,,33,0
+CLT044,Kestrel Investment Partners,KYC Documentation Waiver,2024-10-21,2024-12-05,Compliance Desk A,Approved,High,2024-11-20,30,0
+CLT045,Langford Capital,Periodic Review Exemption,2024-10-31,2024-12-15,Compliance Desk A,Approved,Medium,2024-12-08,38,0
+CLT046,Moorfield Fund Services,CKO Certification Exemption,2024-12-20,2025-02-18,Risk & Controls,Pending,Medium,,102,1
+CLT047,Norwood Securities,Onboarding Deadline Extension,2024-11-03,2025-01-02,Risk & Controls,Escalated,High,,149,1
+CLT048,Overstone Advisory,Periodic Review Exemption,2024-10-03,2025-01-01,Compliance Desk A,Pending,High,,180,1
+CLT049,Parkside Investments,CKO Certification Exemption,2025-02-07,2025-04-08,Risk & Controls,Rejected,High,2025-03-07,28,0
+CLT050,Queensgate Capital,Onboarding Deadline Extension,2024-12-12,2025-01-26,Risk & Controls,Approved,Low,2025-01-19,38,0
